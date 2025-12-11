@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Website Assistant – Live Demo</title>
+
+  <link rel="stylesheet" href="public/style.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f9fc;
+    }
+
+    .header {
+      padding: 40px;
+      text-align: center;
+      background: #4a90e2;
+      color: white;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .demo-note {
+      margin-top: 25px;
+      font-size: 14px;
+      color: #555;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h1>AI Website Assistant</h1>
+    <p>Intercom-style AI Chat Widget — Live Demo</p>
+  </div>
+
+  <div class="container">
+    <h2>About the Widget</h2>
+    <p>
+      This is a live demo of the AI Website Assistant — a lightweight, embeddable chat widget 
+      designed for any website. It uses OpenAI API through a secure Node.js backend.
+    </p>
+
+    <p>
+      The widget is fully customizable and installs in just 2 minutes.  
+      Click the chat button in the bottom-right corner to test it.
+    </p>
+
+    <div class="demo-note">
+      *This demo shows the UI and behavior only. Backend is required for real AI responses.
+    </div>
+  </div>
+
+  <!-- Widget -->
+  <script src="public/config.js"></script>
+  <script src="public/chat-widget.js"></script>
+
+</body>
+</html>
